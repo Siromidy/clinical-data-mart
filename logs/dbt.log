@@ -1,0 +1,31 @@
+[0m14:52:13.820723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd70e2e2d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd6e93e930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd6ee62420>]}
+
+
+============================== 14:52:13.827830 | 3856e1cb-6b74-4c25-82e5-72aaab7124cc ==============================
+[0m14:52:13.827830 [info ] [MainThread]: Running with dbt=1.11.9
+[0m14:52:13.828960 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'version_check': 'True', 'use_colors': 'True', 'write_json': 'True', 'log_format': 'default', 'fail_fast': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'empty': 'None', 'printer_width': '80', 'invocation_command': 'dbt init clinical_data_mart', 'cache_selected_only': 'False', 'introspect': 'True', 'profiles_dir': '/home/codespace/.dbt', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'static_parser': 'True'}
+[0m14:52:13.845320 [info ] [MainThread]: Creating dbt configuration folder at /home/codespace/.dbt
+[0m14:52:13.847698 [debug] [MainThread]: Starter project path: /usr/local/python/3.12.1/lib/python3.12/site-packages/dbt/include/starter_project
+[0m14:52:13.856058 [info ] [MainThread]: 
+Your new dbt project "clinical_data_mart" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:52:13.856924 [info ] [MainThread]: Setting up your profile.
+[0m14:52:23.688609 [info ] [MainThread]: Profile clinical_data_mart written to /home/codespace/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m14:52:23.690571 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 9.94133, "process_in_blocks": "18616", "process_kernel_time": 0.300248, "process_mem_max_rss": "155096", "process_out_blocks": "72", "process_user_time": 3.240714}
+[0m14:52:23.691532 [debug] [MainThread]: Command `dbt init` succeeded at 14:52:23.691332 after 9.94 seconds
+[0m14:52:23.692302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd6e4c3560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd6e653b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72bd6e1225a0>]}
+[0m14:52:23.693285 [debug] [MainThread]: Flushing usage events
+[0m14:52:23.995410 [debug] [MainThread]: An error was encountered while trying to flush usage events

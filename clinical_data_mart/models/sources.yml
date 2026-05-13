@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: main
+    schema: main
+    tables:
+      - name: raw_patients
+      - name: raw_providers
+      - name: raw_departments
+      - name: raw_diagnoses
+      - name: raw_encounters
